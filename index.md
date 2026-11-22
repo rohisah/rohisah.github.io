@@ -6,10 +6,14 @@ Extensive domain experience in Marketing Technology (Cross-channel Marketing Orc
 # Select AI Projects
 <!--Conversational Analytics Agents, Agent Skills, RFM Analysis, Aspect-based Sentiment Analysis, Vibe Coding with Replit-->
 ## <mark style="background-color:#dfefff; color:#111;">Fine-tuning</mark> Mistral AI's Ministral 3 3B model to give it a sports fan personality
-The [Segment Insights Analyst](https://docs.oracle.com/en/cloud/saas/readiness/marketing/26c/fmkt-26c/26C-fusion-marketing-wn-f50669.htm) in Oracle Fusion Marketing enables marketers to analyze segment composition, in natural language, directly in the segment design workflow. The agent answers questions about segment KPIs, composition across supported dimensions, top account previews, and comparisons with another segment.
+Fine-tuning Mistral AI's Ministral 3 3B model to enable it to translate regular English sentences to sentences with sports idioms and expressions.
 
-Read more at: [Segment Insights Analyst for Accounts Segments](https://docs.oracle.com/en/cloud/saas/readiness/marketing/26c/fmkt-26c/26C-fusion-marketing-wn-f50669.htm), [Segment Insights Analyst for Contacts Segments](https://docs.oracle.com/en/cloud/saas/readiness/marketing/26d/fmkt-26d/26D-fusion-marketing-wn-f52070.htm)
+Dataset: Synthetic data with human review
 
+Technology Stack
+- Mistral AI's Ministral 3 3B open-weight model
+- Huggingface Transformers, TRL libraries
+- Google Colab
 
 ## Segment Insights Analyst: <mark style="background-color:#dfefff; color:#111;">conversational analytics agent</mark>
 The [Segment Insights Analyst](https://docs.oracle.com/en/cloud/saas/readiness/marketing/26c/fmkt-26c/26C-fusion-marketing-wn-f50669.htm) in Oracle Fusion Marketing enables marketers to analyze segment composition, in natural language, directly in the segment design workflow. The agent answers questions about segment KPIs, composition across supported dimensions, top account previews, and comparisons with another segment.
