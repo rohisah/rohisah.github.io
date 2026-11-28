@@ -28,7 +28,8 @@ Benefits include:
 - Compliance with the Product Brief template
 
 ## Run Analysis <mark style="background-color:#dfefff; color:#111;">Agent Skill</mark>
-The [agent skill](https://agentskills.io/home) enables runners to track and analyse their runs as they prepare for races. Runners can simply upload screenshots from their Running Apps like Strava to analyse runs.
+The [agent skill](https://agentskills.io/home) enables runners to track and analyse their runs as they prepare for races. Runners can simply upload screenshots from their Running Apps, like Strava, to analyse runs. The skill maintains a persistent record of data points for all runs and aggregate run performance metrics.
+
 
 ## <mark style="background-color:#dfefff; color:#111;">RFM Analysis</mark> for Mobile Apps
 [Oracle Responsys RFM for Mobile Apps](https://docs.oracle.com/en/cloud/saas/marketing/responsys-user/RFM_Overview.htm) intelligently segments customers based on mobile app campaign engagement recency.
